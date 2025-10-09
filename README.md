@@ -41,3 +41,7 @@ cargo run --release
 - **Flechas**: Rotar cámara
 - **WASD**: Mover cámara  
 - **ESC**: Salir
+
+<img width="801" height="601" alt="image" src="https://github.com/user-attachments/assets/5f06909a-9fc6-45a9-9bbb-d180c81ac202" />
+
+
